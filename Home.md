@@ -1,6 +1,6 @@
 # Добро пожаловать в wiki игры Хищник!
 
-[[https://github.com/DrXak/Hunter/blob/master/Preview.JPG|alt=Preview]]
+[[https://github.com/Sumrix/Hunter/blob/master/Preview.JPG|alt=Preview]]
 
 Игра планировалась как упрощённый клон agar.io, по этому многое взято оттуда. Основные правила игры:
 В игре есть 2 вида существ:
