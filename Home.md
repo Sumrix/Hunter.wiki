@@ -1,4 +1,4 @@
-#Добро пожаловать в wiki игры Хищник!
+# Добро пожаловать в wiki игры Хищник!
 
 [[https://github.com/DrXak/Hunter/blob/master/Preview.JPG|alt=Preview]]
 
